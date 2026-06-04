@@ -158,10 +158,10 @@ OAuth2 URL template (replace `<CLIENT_ID>`):
 https://discord.com/api/oauth2/authorize
   ?client_id=<CLIENT_ID>
   &scope=bot+applications.commands
-  &permissions=274877974020
+  &permissions=76804
 ```
 
-That permissions integer corresponds to: View Channels + Send Messages + Manage Messages + Read Message History + Ban Members + Use Application Commands.
+That permissions integer corresponds to: Ban Members + View Channels + Send Messages + Manage Messages + Read Message History.
 
 Hand this URL to server admins. Each server they invite the bot to becomes independently configurable via the slash commands.
 
