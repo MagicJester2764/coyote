@@ -17,7 +17,7 @@ This section is for people running a Discord server who want to add coyote.
 You need an OAuth2 invite URL from the bot's owner. The URL must request:
 
 - **Scopes:** `bot`, `applications.commands`
-- **Permissions:** `Ban Members`, `Manage Messages`, `Read Message History`, `View Channels`, `Send Messages`, `Use Application Commands`
+- **Permissions:** `Ban Members`, `Manage Messages`, `Read Message History`, `View Channels`, `Send Messages`
 
 When you open the URL, pick your server and click **Authorize**. Coyote will appear in the member list immediately. There is nothing else to install — no extra setup, no agent, no script.
 
