@@ -1,0 +1,6 @@
+/target
+.env
+coyote.db
+coyote.db-journal
+coyote.db-wal
+coyote.db-shm

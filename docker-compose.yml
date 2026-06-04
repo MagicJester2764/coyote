@@ -1,0 +1,15 @@
+services:
+  coyote:
+    build: .
+    image: coyote:latest
+    container_name: coyote
+    restart: unless-stopped
+    environment:
+      DISCORD_TOKEN: ${DISCORD_TOKEN:?DISCORD_TOKEN required}
+      DATABASE_URL: sqlite:///data/coyote.db
+      RUST_LOG: ${RUST_LOG:-coyote=info,serenity=warn}
+    volumes:
+      - coyote-data:/data
+
+volumes:
+  coyote-data:

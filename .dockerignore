@@ -1,0 +1,12 @@
+target
+.git
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.dockerignore
+Dockerfile
+docker-compose.yml
+SPEC.md
+README.md
