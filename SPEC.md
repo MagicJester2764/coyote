@@ -50,7 +50,7 @@ Bot token loaded from `DISCORD_TOKEN` env var (or `.env` file).
 ## Required Discord Permissions / Intents
 
 - Intents: `GUILDS`, `GUILD_MESSAGES`, `MESSAGE_CONTENT`.
-- Permissions: `Ban Members`, `Manage Messages`, `Read Message History`, `View Channels`, `Send Messages` (in log channel), `Use Slash Commands`.
+- Permissions: `Ban Members`, `Manage Messages`, `Read Message History`, `View Channels`, `Send Messages` (in log channel).
 
 ## Architecture
 
