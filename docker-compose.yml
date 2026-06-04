@@ -1,11 +1,11 @@
 services:
   coyote:
-    build: .
-    image: coyote:latest
+    image: ghcr.io/magicjester2764/coyote:main
+    pull_policy: always
     container_name: coyote
     restart: unless-stopped
     environment:
-      DISCORD_TOKEN: ${DISCORD_TOKEN:?DISCORD_TOKEN required}
+      DISCORD_TOKEN: ${DISCORD_TOKEN:?DISCORD_TOKEN required in .env}
       DATABASE_URL: sqlite:///data/coyote.db
       RUST_LOG: ${RUST_LOG:-coyote=info,serenity=warn}
     volumes:
